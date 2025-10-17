@@ -162,7 +162,7 @@ Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh m�
 
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f7f717f5-7c60-494b-92ef-850f39358644" />
 
-### code:* 
+### code:
 
 route/wep.php
 
@@ -214,6 +214,7 @@ Route::get('/search', [SearchController::class, 'search'])->name('search');
 ### code
 
 Http/Controllers/HomeController.php
+
 <?php
 
 namespace App\Http\Controllers;
@@ -243,10 +244,14 @@ class HomeController extends Controller
     }
 }
 # User Strong 7: View
+
 View là phần giao diện hiển thị cho người dùng.
 Trong Laravel, Views thường nằm trong thư mục resources/views.
+
 ### code:
+
 home.blade.php
+
 @extends('layouts.user')
 
 @section('title', 'Home')
@@ -322,8 +327,11 @@ home.blade.php
 </script>
 
 @endsection
+
 # Sprint Meeting 4: ORM
+
 ## User Story 8: Model Database
+
 Model database chính là một class (lớp) trong code:
 
 Đại diện cho một bảng trong cơ sở dữ liệu.
@@ -349,12 +357,16 @@ class Product extends Model
     ];
 }
 Table: product(title, price, image_url).
+
 ## User Story 9:
+
 php artisan key:generate
 php artisan migrate
 php artisan db:seed
 <img width="1006" height="374" alt="image" src="https://github.com/user-attachments/assets/9cc2f306-d5e5-4fb5-abe2-69d456c28bd0" />
+
 ## User story 10: CURD
+
 Định nghĩa CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
 
 C – Create: Tạo mới (ví dụ: thêm bản ghi vào bảng, thêm người dùng mới).
@@ -424,8 +436,11 @@ class ProductController extends Controller
         return redirect()->route('products.index')->with('success', 'Xóa sản phẩm thành công!');
     }
 }
+
 # Sprint Meeting 5:
+
 ## User Story 11: Middlewere
+
 Đây là một phần rất quan trọng để kiểm soát việc truy cập và bảo vệ route (đặc biệt là phần Authentication, phân quyền admin/user, v.v.).
 
 app/Http/Middleware/RedirectIfAuthenticated.php
@@ -459,7 +474,9 @@ class RedirectIfAuthenticated
         return $next($request);
     }
 }
+
 ## User Story 12: Authentication
+
 Authentication (xác thực người dùng) trong project
 <?php
 
@@ -529,10 +546,13 @@ class AuthController extends Controller
     }
 }
 Xử lý đăng ký/đăng nhập của wep
+
 ## User Story 13: Blade template
-1.Cấu trúc Blade Template trong project
+
+1. Cấu trúc Blade Template trong project
+
 <img width="930" height="578" alt="image" src="https://github.com/user-attachments/assets/d21bcb59-567a-421f-8567-4d8f04137650" />
-2.File Layout chính – layouts/app.blade.php
+2. File Layout chính – layouts/app.blade.php
 <!DOCTYPE html>
 <html lang="en">
 <head>
