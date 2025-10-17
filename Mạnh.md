@@ -12,9 +12,8 @@ PHP code must begin with <?php tag.
 PHP code must end with ?> tag (nếu cần, với file PHP thuần có thể bỏ ?>).
 
 Code runs without syntax error in PHP interpreter.
-
-
-<pre> ```php <?php $duong = "Duong"; echo $duong . "<br>"; $age = 19; if ($age > 18) { echo "Du tuoi bau cu<br>"; } else { echo "Khong du tuoi<br>"; } $a = 5; $b = 10; $sum = $a + $b; echo "sum = $sum<br>"; ?> ``` </pre>> $duong = "Duong";
+<pre> 
+ $duong = "Duong";
         echo $duong . "<br>";
 
         $age = 19;
@@ -28,3 +27,5 @@ Code runs without syntax error in PHP interpreter.
         $b = 10;
         $sum = $a + $b;
         echo "sum = $sum<br>";
+
+
