@@ -27,7 +27,7 @@ $duong = "Duong";
         $sum = $a + $b;
         echo "sum = $sum<br>";
 <img width="1026" height="324" alt="image" src="https://github.com/user-attachments/assets/7fc1dd59-408d-439c-8f4f-8e83b142f62f" />
-User Story 2: PHP Programming Control
+# User Story 2: PHP Programming Control
 As a PHP programmer I want to use programming control structures like if, else, switch, for, while, and foreach So that I can control the flow of my application based on conditions and loops.
 
 Acceptance Criteria:
@@ -37,7 +37,6 @@ Developer can implement conditional branching using if/else/switch.
 Developer can iterate through collections with for, while, foreach.
 
 Control structures execute correctly and produce expected output.
-
 class Test extends Controller
 {
     public function index()
@@ -66,8 +65,8 @@ class Test extends Controller
         return $output;
     }
 }
-Screenshot 2025-10-16 at 12 59 45 PM
-User Story 3: Methods in PHP
+<img width="1072" height="380" alt="image" src="https://github.com/user-attachments/assets/c164ab20-193c-43cf-ba80-a878782cbd72" />
+# User Story 3: Methods in PHP
 As a PHP developer I want to define and use functions/methods in my code So that I can reuse logic, keep my code modular, and improve maintainability.
 
 Acceptance Criteria:
@@ -77,7 +76,6 @@ Functions can be defined using function keyword.
 Functions accept parameters and return values correctly.
 
 Functions can be reused multiple times within the program.
-
 class Test extends Controller
 {
     public function index()
@@ -125,8 +123,8 @@ class Calculator {
         return $a - $b;
     }
 }
-Screenshot 2025-10-16 at 9 13 07 AM
-User Story 4: PHP in Web Application Development
+<img width="1270" height="490" alt="image" src="https://github.com/user-attachments/assets/28f3baaf-ed92-4312-a8ed-d54b004113c0" />
+# User Story 4: PHP in Web Application Development
 As a web developer I want to integrate PHP with HTML, CSS, and databases So that I can build dynamic and interactive web applications that respond to user input.
 
 Acceptance Criteria:
@@ -138,20 +136,18 @@ PHP can connect to a database (e.g., MySQL) and retrieve/store data.
 The web app displays dynamic content based on user input.
 
 Output is rendered correctly in the browser.
-
-Sprint Meeting 3: <Module & Review>
-User Strong 5: Route
-Nội dung:
+# Sprint Meeting 3: <Module & Review>
+## User Strong 5: Route
+### Nội dung:
 Route (định tuyến): là cách ánh xạ (mapping) một URL tới một hàm xử lý (controller/action) trong ứng dụng web.
 
 Trong PHP thuần: bạn có thể kiểm tra $_SERVER['REQUEST_URI'] và xử lý theo URL.
 
 Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh mẽ để map URL → Controller/Closure.
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f7f717f5-7c60-494b-92ef-850f39358644" />
 
-485910221-7b483c8e-1ab5-408e-8b86-efc4c5222d91
-code:
+### code:
 route/wep.php
-
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController;
@@ -187,16 +183,13 @@ Route::middleware(['auth', 'userAccess:admin'])->group(function () {
 
 // Tìm kiếm
 Route::get('/search', [SearchController::class, 'search'])->name('search');
-
-User Strong 6: Controllers
-Nội dung
+# User Strong 6: Controllers
+### Nội dung
 -Controller là lớp (class) dùng để xử lý yêu cầu (request) từ người dùng.
 
 -Trong Laravel: Controller thường đặt trong thư mục app/Http/Controllers
-
-code
+### code
 Http/Controllers/HomeController.php
-
 <?php
 
 namespace App\Http\Controllers;
@@ -225,13 +218,11 @@ class HomeController extends Controller
         return view('dashboard');
     }
 }
-
-User Strong 7: View
+# User Strong 7: View
 View là phần giao diện hiển thị cho người dùng.
 Trong Laravel, Views thường nằm trong thư mục resources/views.
-code:
+### code:
 home.blade.php
-
 @extends('layouts.user')
 
 @section('title', 'Home')
@@ -307,8 +298,8 @@ home.blade.php
 </script>
 
 @endsection
-Sprint Meeting 4: ORM
-User Story 8: Model Database
+# Sprint Meeting 4: ORM
+## User Story 8: Model Database
 Model database chính là một class (lớp) trong code:
 
 Đại diện cho một bảng trong cơ sở dữ liệu.
@@ -316,7 +307,6 @@ Model database chính là một class (lớp) trong code:
 Mỗi object (instance) của model tương ứng với một dòng (record/row) trong bảng.
 
 Giúp bạn làm việc với dữ liệu không cần viết SQL trực tiếp, mà dùng cú pháp hướng đối tượng.
-
 <?php
 
 namespace App\Models;
@@ -335,21 +325,18 @@ class Product extends Model
     ];
 }
 Table: product(title, price, image_url).
-
-User Story 9:
+## User Story 9:
 php artisan key:generate
 php artisan migrate
 php artisan db:seed
-Screenshot 2025-10-16 at 2 03 44 PM
-User story 10: CURD
+<img width="1006" height="374" alt="image" src="https://github.com/user-attachments/assets/9cc2f306-d5e5-4fb5-abe2-69d456c28bd0" />
+## User story 10: CURD
 Định nghĩa CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
 
 C – Create: Tạo mới (ví dụ: thêm bản ghi vào bảng, thêm người dùng mới).
 R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viên từ bảng).
 U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên có id = 05 từ "Nam" thành "Minh").
 D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).
-Code
-
 <?php
 
 namespace App\Http\Controllers;
@@ -413,8 +400,8 @@ class ProductController extends Controller
         return redirect()->route('products.index')->with('success', 'Xóa sản phẩm thành công!');
     }
 }
-Sprint Meeting 5:
-User Story 11: Middlewere
+# Sprint Meeting 5:
+## User Story 11: Middlewere
 Đây là một phần rất quan trọng để kiểm soát việc truy cập và bảo vệ route (đặc biệt là phần Authentication, phân quyền admin/user, v.v.).
 
 app/Http/Middleware/RedirectIfAuthenticated.php
@@ -448,9 +435,8 @@ class RedirectIfAuthenticated
         return $next($request);
     }
 }
-User Story 12: Authentication
+## User Story 12: Authentication
 Authentication (xác thực người dùng) trong project
-
 <?php
 
 namespace App\Http\Controllers;
@@ -519,11 +505,10 @@ class AuthController extends Controller
     }
 }
 Xử lý đăng ký/đăng nhập của wep
-
-User Story 13: Blade template
-Cấu trúc Blade Template trong project
-Screenshot 2025-10-16 at 6 06 43 PM
-File Layout chính – layouts/app.blade.php
+## User Story 13: Blade template
+1.Cấu trúc Blade Template trong project
+<img width="930" height="578" alt="image" src="https://github.com/user-attachments/assets/d21bcb59-567a-421f-8567-4d8f04137650" />
+2.File Layout chính – layouts/app.blade.php
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -552,7 +537,7 @@ File Layout chính – layouts/app.blade.php
     </div>
 </body>
 </html>
-View kế thừa layout – ví dụ auth/login.blade.php
+3.View kế thừa layout – ví dụ auth/login.blade.php
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -603,9 +588,8 @@ View kế thừa layout – ví dụ auth/login.blade.php
 </body>
 </html>
 Một vài cú pháp Blade quan trọng
-
-Screenshot 2025-10-16 at 6 09 13 PM
-Sprint Meeting 7
+<img width="1306" height="808" alt="image" src="https://github.com/user-attachments/assets/d8be7142-84b4-41b2-9216-9dafd918aac6" />
+# Sprint Meeting 7
 RESTful API là một kiểu giao tiếp giữa client và server (thường qua HTTP) tuân theo các nguyên tắc REST (Representational State Transfer)
 Client (frontend, app di động, Postman, v.v.) gửi yêu cầu (request) đến server.
 Server (Laravel) trả về dữ liệu (response), thường ở dạng JSON.
@@ -661,16 +645,18 @@ Server (Laravel) trả về dữ liệu (response), thường ở dạng JSON.
         $product->delete();
         return response()->json(['message' => 'Product deleted successfully'], 200);
     }
+
 Route::get('/products', [ProductController::class, 'apiIndex']);
 Route::get('/products/{id}', [ProductController::class, 'apiShow']);
 Route::post('/products', [ProductController::class, 'apiStore']);
 Route::put('/products/{id}', [ProductController::class, 'apiUpdate']);
 Route::delete('/products/{id}', [ProductController::class, 'apiDestroy']);
-User Story 14: Restful API (get)
-Screenshot 2025-10-16 at 6 43 37 PM
-User Story 15: Restful API (Post)
-Screenshot 2025-10-16 at 7 38 18 PM
-User Story 16: Restful API (PUT)
-Screenshot 2025-10-16 at 7 40 41 PM
-User Story 17: Restful API (DELETE)
-Screenshot 2025-10-16 at 7 45 03 PM
+## User Story 14: Restful API (get)
+<img width="3350" height="1478" alt="image" src="https://github.com/user-attachments/assets/751817a0-4efc-4752-aa38-c1cc98b2b8b2" />
+## User Story 15: Restful API (Post)
+<img width="2464" height="1472" alt="image" src="https://github.com/user-attachments/assets/ffa6aa77-cc24-453e-b6c3-ca980906434a" />
+## User Story 16: Restful API (PUT)
+<img width="2484" height="1648" alt="image" src="https://github.com/user-attachments/assets/57c5f38f-a168-474d-b44c-e67ad4bb4572" />
+## User Story 17: Restful API (DELETE)
+<img width="2492" height="1604" alt="image" src="https://github.com/user-attachments/assets/075e3b17-fb20-48db-8c00-0c3b5c47b17b" />
+
