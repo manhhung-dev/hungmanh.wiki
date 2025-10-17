@@ -201,6 +201,7 @@ Route::middleware(['auth', 'userAccess:admin'])->group(function () {
 // Tìm kiếm
 Route::get('/search', [SearchController::class, 'search'])->name('search');
 
+
 # User Strong 6: Controllers
 
 ### Nội dung
