@@ -3,7 +3,9 @@ Review user stories of Sprint on 22 August 2025
 
 OK
 # Sprint Meeting 2:
-##User Story 1: PHP Syntax 
+
+## User Story 1: PHP Syntax 
+
 As a beginner PHP learner I want to know that a PHP script always starts with So that I can write valid PHP code that runs correctly.
 
 Acceptance Criteria:
@@ -13,6 +15,7 @@ PHP code must begin with <?php tag.
 PHP code must end with ?> tag (nếu cần, với file PHP thuần có thể bỏ ?>).
 
 Code runs without syntax error in PHP interpreter.
+
 $duong = "Duong";
         echo $duong . "<br>";
 
@@ -29,7 +32,9 @@ $duong = "Duong";
         echo "sum = $sum<br>";
 
 <img width="1026" height="324" alt="image" src="https://github.com/user-attachments/assets/7fc1dd59-408d-439c-8f4f-8e83b142f62f" />
-# User Story 2: PHP Programming Control
+
+##  User Story 2: PHP Programming Control
+
 As a PHP programmer I want to use programming control structures like if, else, switch, for, while, and foreach So that I can control the flow of my application based on conditions and loops.
 
 Acceptance Criteria:
@@ -125,8 +130,11 @@ class Calculator {
         return $a - $b;
     }
 }
+
 <img width="1270" height="490" alt="image" src="https://github.com/user-attachments/assets/28f3baaf-ed92-4312-a8ed-d54b004113c0" />
+
 ## User Story 4: PHP in Web Application Development
+
 As a web developer I want to integrate PHP with HTML, CSS, and databases So that I can build dynamic and interactive web applications that respond to user input.
 
 Acceptance Criteria:
@@ -138,9 +146,13 @@ PHP can connect to a database (e.g., MySQL) and retrieve/store data.
 The web app displays dynamic content based on user input.
 
 Output is rendered correctly in the browser.
+
 # Sprint Meeting 3: <Module & Review>
+
 ## User Strong 5: Route
+
 ### Nội dung:
+
 Route (định tuyến): là cách ánh xạ (mapping) một URL tới một hàm xử lý (controller/action) trong ứng dụng web.
 
 Trong PHP thuần: bạn có thể kiểm tra $_SERVER['REQUEST_URI'] và xử lý theo URL.
@@ -150,6 +162,7 @@ Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh m�
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f7f717f5-7c60-494b-92ef-850f39358644" />
 
 ### code:
+
 route/wep.php
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
@@ -186,12 +199,17 @@ Route::middleware(['auth', 'userAccess:admin'])->group(function () {
 
 // Tìm kiếm
 Route::get('/search', [SearchController::class, 'search'])->name('search');
+
 # User Strong 6: Controllers
+
 ### Nội dung
+
 -Controller là lớp (class) dùng để xử lý yêu cầu (request) từ người dùng.
 
 -Trong Laravel: Controller thường đặt trong thư mục app/Http/Controllers
+
 ### code
+
 Http/Controllers/HomeController.php
 <?php
 
