@@ -164,6 +164,7 @@ Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh m�
 ### code:
 
 route/wep.php
+
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ProductController;
