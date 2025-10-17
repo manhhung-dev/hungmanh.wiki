@@ -162,11 +162,46 @@ Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh m�
 
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f7f717f5-7c60-494b-92ef-850f39358644" />
 
-### code:[text](url)
+### code:* 
 
 route/wep.php
 
-[text](url)
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\ProductController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\AdminController;
+use App\Http\Controllers\CartController;
+use App\Http\Controllers\SearchController;
+
+Route::get('/', [HomeController::class, 'index'])->name('home');
+
+// Đăng nhập / đăng ký
+Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
+Route::post('/login', [AuthController::class, 'login']);
+Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
+Route::post('/register', [AuthController::class, 'register']);
+Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
+
+// Quản lý sản phẩm
+Route::get('/products', [ProductController::class, 'index'])->name('products.index');
+Route::get('/products/{id}', [ProductController::class, 'detail'])->name('products.detail');
+Route::get('/products/{id}/edit', [ProductController::class, 'edit'])->name('products.edit');
+Route::post('/products/{id}', [ProductController::class, 'update'])->name('products.update');
+
+// Giỏ hàng
+Route::get('/cart', [CartController::class, 'index'])->name('cart');
+Route::post('/cart/add/{id}', [CartController::class, 'add'])->name('cart.add');
+
+// Trang admin
+Route::middleware(['auth', 'userAccess:admin'])->group(function () {
+    Route::get('/admin', [AdminController::class, 'index'])->name('admin.dashboard');
+    Route::get('/admin/products', [AdminController::class, 'manageProducts'])->name('admin.products');
+});
+
+// Tìm kiếm
+Route::get('/search', [SearchController::class, 'search'])->name('search');
+* 
 
 # User Strong 6: Controllers
 
