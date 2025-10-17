@@ -1,5 +1,6 @@
 # Sprint Meeting 1:
 Review user stories of Sprint on 22 August 2025
+
 OK
 # Sprint Meeting 2:
 ##User Story 1: PHP Syntax 
@@ -26,6 +27,7 @@ $duong = "Duong";
         $b = 10;
         $sum = $a + $b;
         echo "sum = $sum<br>";
+
 <img width="1026" height="324" alt="image" src="https://github.com/user-attachments/assets/7fc1dd59-408d-439c-8f4f-8e83b142f62f" />
 # User Story 2: PHP Programming Control
 As a PHP programmer I want to use programming control structures like if, else, switch, for, while, and foreach So that I can control the flow of my application based on conditions and loops.
@@ -66,7 +68,7 @@ class Test extends Controller
     }
 }
 <img width="1072" height="380" alt="image" src="https://github.com/user-attachments/assets/c164ab20-193c-43cf-ba80-a878782cbd72" />
-# User Story 3: Methods in PHP
+## User Story 3: Methods in PHP
 As a PHP developer I want to define and use functions/methods in my code So that I can reuse logic, keep my code modular, and improve maintainability.
 
 Acceptance Criteria:
@@ -124,7 +126,7 @@ class Calculator {
     }
 }
 <img width="1270" height="490" alt="image" src="https://github.com/user-attachments/assets/28f3baaf-ed92-4312-a8ed-d54b004113c0" />
-# User Story 4: PHP in Web Application Development
+## User Story 4: PHP in Web Application Development
 As a web developer I want to integrate PHP with HTML, CSS, and databases So that I can build dynamic and interactive web applications that respond to user input.
 
 Acceptance Criteria:
@@ -144,6 +146,7 @@ Route (định tuyến): là cách ánh xạ (mapping) một URL tới một hà
 Trong PHP thuần: bạn có thể kiểm tra $_SERVER['REQUEST_URI'] và xử lý theo URL.
 
 Trong Laravel (PHP framework): có sẵn hệ thống định tuyến mạnh mẽ để map URL → Controller/Closure.
+
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f7f717f5-7c60-494b-92ef-850f39358644" />
 
 ### code:
