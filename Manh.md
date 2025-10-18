@@ -355,7 +355,7 @@ Table: product(title, price, image_url).
 php artisan key:generate
 php artisan migrate
 php artisan db:seed
-<img width="513" height="170" alt="image" src="https://github.com/user-attachments/assets/a83ea366-29ed-40d9-98e2-d7cbdecaedd4" />
+<img width="537" height="381" alt="Screenshot 2025-10-18 133335" src="https://github.com/user-attachments/assets/9c9c2715-483f-42f0-84da-e052fbe3983f" />
 
 ## User story 10: CURD
 
@@ -539,7 +539,8 @@ class AuthController extends Controller
 Xử lý đăng ký/đăng nhập của wep
 ## User Story 13: Blade template
 1. Cấu trúc Blade Template trong project
-<img width="465" height="289" alt="image" src="https://github.com/user-attachments/assets/52e8febf-5358-4eff-950c-e527a9ddcf7f" />
+<img width="497" height="689" alt="Screenshot 2025-10-18 134154" src="https://github.com/user-attachments/assets/651c830b-7a56-4538-a6c4-3a10e4afae81" />
+
 2. File Layout chính – layouts/app.blade.php
 
 <!DOCTYPE html>
